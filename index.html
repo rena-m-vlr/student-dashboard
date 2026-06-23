@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Student Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+
+        <h2>🎓 SmartStudent</h2>
+
+        <ul>
+            <li class="nav-item active" onclick="showSection(this)">
+                🏠 Dashboard
+            </li>
+
+            <li class="nav-item" onclick="showSection(this)">
+                📅 Planner
+            </li>
+
+            <li class="nav-item" onclick="showSection(this)">
+                📚 Tasks
+            </li>
+
+            <li class="nav-item" onclick="showSection(this)">
+                📊 Analytics
+            </li>
+        </ul>
+
+    </aside>
+
+    <main class="main">
+
+        <div class="welcome-card">
+            <h1>Good Morning 👋</h1>
+            <p>Your AI Academic Copilot is ready.</p>
+        </div>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>🔥 Productivity Score</h3>
+                <h1>82%</h1>
+                <p>
+                    Based on assignments completed,
+                    attendance and study consistency.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>📅 Upcoming Exams</h3>
+
+                <ul>
+                    <li>Machine Learning - Aug 20</li>
+                    <li>Database Systems - Aug 25</li>
+                    <li>Operating Systems - Aug 28</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>📌 Upcoming Assignments</h3>
+
+                <div id="assignment-list"></div>
+            </div>
+
+            <div class="card">
+                <h3>🧠 AI Priority Engine</h3>
+
+                <div id="priority-list"></div>
+            </div>
+
+            <div class="card full-width">
+                <h3>🎯 Progress Tracker</h3>
+
+                <p>Assignment Completion</p>
+
+                <div class="progress">
+                    <div class="progress-fill"></div>
+                </div>
+
+                <p>72% Completed</p>
+            </div>
+
+            <div class="card full-width">
+                <h3>🤖 AI Recommendations</h3>
+
+                <div id="recommendations"></div>
+            </div>
+
+            <div class="card full-width">
+
+                <h3>📖 AI Daily Study Planner</h3>
+
+                <button onclick="generatePlan()">
+                    Generate Study Plan
+                </button>
+
+                <div id="study-plan"></div>
+
+            </div>
+
+            <div class="card full-width">
+
+                <h3>➕ Create Your Own Schedule</h3>
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter Task"
+                >
+
+                <input
+                    type="time"
+                    id="timeInput"
+                >
+
+                <button onclick="addTask()">
+                    Add Schedule
+                </button>
+
+                <div id="userTasks"></div>
+
+            </div>
+
+            <div class="card full-width">
+
+                <h3>🤖 AI Academic Coach</h3>
+
+                <button onclick="askAI()">
+                    Get Recommendation
+                </button>
+
+                <p id="aiResponse"></p>
+            </div>
+            <div class="card full-width">
+
+    <h3>📧 Smart Email Notification Center</h3>
+
+    <p>
+        Connect your academic email to receive important notifications.
+    </p>
+
+    <input
+        type="email"
+        id="emailInput"
+        placeholder="Enter Email Address"
+    >
+
+    <button onclick="connectEmail()">
+        Connect Email
+    </button>
+
+    <div id="emailStatus"></div>
+
+    <div id="notificationBox"></div>
+    <h2>AI Academic Assistant</h2>
+
+<textarea
+id="question"
+placeholder="Ask AI..."
+></textarea>
+
+<button onclick="askOpenAI()">
+Ask AI
+</button>
+
+<div id="answer"></div>
+
+</div>
+
+<script src="script.js"></script>
+</script>
+</body>
+</html>
